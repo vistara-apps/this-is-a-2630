@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: rgb(15 23 42);
+    color: rgb(241 245 249);
+  }
+}
+
+@layer components {
+  .card-dark {
+    background: linear-gradient(145deg, rgb(30 41 59), rgb(15 23 42));
+    border: 1px solid rgb(51 65 85);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  }
+  
+  .card-elevated {
+    background: linear-gradient(145deg, rgb(51 65 85), rgb(30 41 59));
+    border: 1px solid rgb(71 85 105);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+  }
+  
+  .metric-card {
+    background: linear-gradient(135deg, rgb(30 41 59) 0%, rgb(15 23 42) 100%);
+    border: 1px solid rgb(51 65 85);
+    transition: all 0.2s ease;
+  }
+  
+  .metric-card:hover {
+    border-color: rgb(59 130 246);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(59, 130, 246, 0.1);
+  }
+  
+  .btn-primary {
+    background: linear-gradient(135deg, rgb(59 130 246), rgb(37 99 235));
+    border: 1px solid rgb(29 78 216);
+    color: white;
+    transition: all 0.2s ease;
+  }
+  
+  .btn-primary:hover {
+    background: linear-gradient(135deg, rgb(37 99 235), rgb(29 78 216));
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+  }
+  
+  .status-dot {
+    animation: pulse 2s ease-in-out infinite;
+  }
+}
